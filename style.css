@@ -1,0 +1,59 @@
+/* =========================================================
+   Janith Navoda Portfolio — Stitch-matched responsive styles
+   ========================================================= */
+:root{color-scheme:light;--emerald-accent:#059669;--mint-bright:#34D399;--primary:#047857;--surface:#fff;--surface-container:#F6FAF8;--surface-card:#fff;--on-surface:#0F172A;--on-surface-variant:#475569;--outline:#E2E8F0;--header-bg:rgba(255,255,255,.90);--drawer-bg:rgba(255,255,255,.88);--font-display:"Alata",sans-serif;--font-body:"Instrument Sans",sans-serif}
+html.dark{color-scheme:dark;--primary:#10B981;--surface:#090D0B;--surface-container:#111814;--surface-card:#14221B;--on-surface:#F0FDF4;--on-surface-variant:#E2E8F0;--outline:#1F2E26;--header-bg:rgba(9,13,11,.90);--drawer-bg:rgba(17,24,20,.90)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;min-height:100vh;background:var(--surface);color:var(--on-surface);font-family:var(--font-body);-webkit-font-smoothing:antialiased}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}[hidden]{display:none!important}.material-symbols-outlined{display:inline-block;line-height:1!important;vertical-align:middle;white-space:nowrap;user-select:none}
+.site-header,header.sticky{position:sticky;top:0;z-index:40;background:var(--header-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--outline)}
+.brand-logo{font-family:var(--font-display);font-size:24px;letter-spacing:-.02em}.accent-dot{color:var(--primary)}
+.nav-link{position:relative}.nav-link:after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .18s ease}.nav-link:hover:after,.nav-link.active:after{transform:scaleX(1)}
+#drawer-backdrop{position:fixed;inset:0;z-index:60;background:rgba(9,13,11,.4);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}#mobile-drawer{width:288px;max-width:88vw;height:100%;margin-left:auto;background:var(--drawer-bg);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-left:1px solid var(--outline);box-shadow:-12px 0 32px rgba(0,0,0,.16)}
+#home{min-height:560px}#home img{object-fit:cover;border-radius:12px}#rotating-role{transition:opacity .22s ease,transform .22s ease}
+#about,#skills,#experience{background:var(--surface-container)}section{scroll-margin-top:72px}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+#projects-track{scrollbar-width:none}#projects-track::-webkit-scrollbar{display:none}#projects-track>*{flex:0 0 min(340px,86vw)}
+#screenshot-modal{width:min(92vw,1000px);max-height:90vh;border:1px solid var(--outline);border-radius:16px;padding:0;background:var(--surface);color:var(--on-surface)}#screenshot-modal::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}#screenshot-modal-img{max-height:72vh;width:100%;object-fit:contain}
+#contact-form input,#contact-form textarea{width:100%;max-width:100%;background:var(--surface);color:var(--on-surface)}#contact-feedback{min-height:1.4em}
+@media(max-width:1023px){#home{max-width:768px;padding-top:48px;padding-bottom:48px}#home>div{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}#home>div>div:first-child{grid-column:span 7}#home>div>div:last-child{grid-column:span 5;justify-content:center}#home img{width:224px;height:224px}#about>div,#education>div,#skills>div,#projects>div,#experience>div,#contact>div{max-width:768px;margin-left:auto;margin-right:auto}#projects-track>*{flex-basis:min(320px,75vw)}}
+@media(max-width:639px){html{scroll-padding-top:60px}#home{min-height:0;padding:32px 16px!important}#home>div{display:flex;flex-direction:column;align-items:stretch;gap:24px}#home>div>div:first-child{order:2;align-items:center;text-align:center;gap:16px}#home>div>div:last-child{order:1;justify-content:center}#home img{width:160px;height:160px;border-radius:10px}#home h1{font-size:32px;line-height:40px}#home .hero-cta-group{justify-content:center;flex-wrap:wrap}#home .social-links{justify-content:center}#about,#education,#skills,#projects,#experience,#contact{padding:32px 16px!important}#about>div,#education>div,#skills>div,#projects>div,#experience>div,#contact>div{padding-left:0!important;padding-right:0!important}#projects-track>*{flex-basis:86vw}#contact-form{padding:16px!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Mobile-only refinements based on the supplied Stitch phone screens.
+   Desktop and tablet rules above are intentionally left untouched. */
+@media (max-width:639px){
+  #home{padding:28px 16px 30px!important;gap:0}
+  #home>div{gap:18px}
+  #home>div>div:first-child{gap:13px;width:100%}
+  #home>div>div:first-child>div:first-child{align-self:center}
+  #home img{width:132px;height:132px;border-radius:10px}
+  #home>div>div:last-child>div{padding:6px;border-radius:16px}
+  #home h1{font-size:25px;line-height:1.25;letter-spacing:-.02em}
+  #home>div>div:first-child>div:nth-child(2){gap:5px}
+  #home>div>div:first-child>div:nth-child(2)>p{justify-content:center;font-size:14px;line-height:1.45}
+  #home>div>div:first-child>p{font-size:12px;line-height:1.6;max-width:330px}
+  #home .hero-cta-group{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}
+  #home .hero-cta-group>a{min-width:0;padding:10px 8px;font-size:12px;white-space:nowrap}
+  #home .social-links{gap:9px;padding-top:0}
+  #home .social-links>a{width:36px;height:36px}
+
+  #about,#education,#skills,#projects,#experience,#contact{padding:28px 16px!important}
+  #about>div,#education>div,#skills>div,#projects>div,#experience>div,#contact>div{width:100%;max-width:100%}
+  #contact>div{display:flex;flex-direction:column;gap:18px}
+  #contact>div>div:first-child{gap:8px}
+  #contact h2{font-size:20px;line-height:1.35}
+  #contact>div>div:first-child>p{font-size:12px;line-height:1.55}
+  #contact>div>div:first-child>div:first-of-type{gap:8px;padding-top:2px}
+  #contact>div>div:first-child>div:last-child{justify-content:center;padding-top:8px}
+  #contact>div>div:first-child>div:last-child>a{font-size:12px;padding:7px 12px}
+  #contact-form{width:100%;gap:9px;padding:12px!important;border-radius:14px}
+  #contact-form label{gap:5px}
+  #contact-form label>span{font-size:12px}
+  #contact-form input{min-height:36px;padding:8px 10px;font-size:12px}
+  #contact-form textarea{min-height:60px;padding:8px 10px;font-size:12px}
+  #contact-form>div{padding-top:0}
+  #contact-form button{width:100%;min-height:38px;padding:8px 12px;font-size:12px}
+  #contact-feedback{font-size:11px}
+  body>footer>div{flex-direction:column;justify-content:center;text-align:center;gap:5px;padding:20px 16px!important}
+  body>footer p{font-size:11px;line-height:1.5;max-width:300px}
+}

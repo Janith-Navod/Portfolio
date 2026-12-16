@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Janith Navoda — Web Developer &amp; UI/UX Designer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-accent': '#059669',
+        'mint-bright': '#34D399',
+        'light-primary': '#047857',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#ECFDF5',
+        'light-on-primary-container': '#047857',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F172A',
+        'light-surface-container': '#F6FAF8',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#E2E8F0',
+        'dark-primary': '#10B981',
+        'dark-on-primary': '#090D0B',
+        'dark-primary-container': '#14221B',
+        'dark-on-primary-container': '#34D399',
+        'dark-surface': '#090D0B',
+        'dark-on-surface': '#F0FDF4',
+        'dark-surface-container': '#111814',
+        'dark-surface-card': '#14221B',
+        'dark-on-surface-variant': '#E2E8F0',
+        'dark-outline': '#1F2E26',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'drawer-slide': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'drawer-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-slide': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+
+<link href="style.css" rel="stylesheet"/></head>
+<body class="min-h-[1024px] bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Sticky Single-Row Header -->
+<header class="sticky top-0 z-40 border-b border-light-outline dark:border-dark-outline bg-light-surface/90 dark:bg-dark-surface/90 backdrop-blur-md">
+<div class="max-w-6xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+<a class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface tracking-tight" href="#home">
+<span data-design-text-token="headline-md">janith</span><span class="text-light-primary dark:text-dark-primary" data-design-text-token="headline-md">.</span>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+<a class="nav-link font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" href="#home">
+<span data-design-text-token="label-lg">Home</span>
+</a>
+<a class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" href="#about">
+<span data-design-text-token="label-lg">About Me</span>
+</a>
+<a class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" href="#education">
+<span data-design-text-token="label-lg">My Education</span>
+</a>
+<a class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" href="#skills">
+<span data-design-text-token="label-lg">My Skills</span>
+</a>
+<a class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" href="#projects">
+<span data-design-text-token="label-lg">My Projects</span>
+</a>
+<a class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" href="#experience">
+<span data-design-text-token="label-lg">Experience &amp; Activities</span>
+</a>
+<a class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" href="#contact">
+<span data-design-text-token="label-lg">Contact Me</span>
+</a>
+</nav>
+<!-- Header Actions -->
+<div class="flex items-center gap-gutter-sm">
+<button aria-label="Toggle Light and Dark Mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-accent" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="theme-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg" id="theme-icon">dark_mode</span>
+</button>
+<button aria-controls="mobile-drawer" aria-expanded="false" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary" id="drawer-open-btn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Slide-Over Translucent Drawer (Tablet & Mobile) -->
+<div class="fixed inset-0 z-50 bg-dark-surface/40 backdrop-blur-sm transition-opacity duration-drawer-slide" hidden="" id="drawer-backdrop">
+<aside aria-label="Mobile Navigation" class="ml-auto h-full w-72 max-w-full p-gutter-lg border-l border-light-outline dark:border-dark-outline bg-light-surface/85 dark:bg-dark-surface-container/85 backdrop-blur-md text-light-on-surface dark:text-dark-on-surface flex flex-col justify-between shadow-xl" data-component-id="drawer-left" data-component-type="drawer" data-component-variant="right" id="mobile-drawer">
+<div>
+<div class="flex items-center justify-between pb-gutter-md mb-gutter-md border-b border-light-outline dark:border-dark-outline">
+<span class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
+<span data-design-text-token="headline-md">janith</span><span class="text-light-primary dark:text-dark-primary" data-design-text-token="headline-md">.</span>
+</span>
+<button aria-label="Close navigation" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary" id="drawer-close-btn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">close</span>
+</button>
+</div>
+<nav aria-label="Drawer Links" class="flex flex-col gap-gutter-xs">
+<a class="drawer-link px-gutter-md py-2.5 rounded font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors" href="#home">
+<span data-design-text-token="label-lg">Home</span>
+</a>
+<a class="drawer-link px-gutter-md py-2.5 rounded font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors" href="#about">
+<span data-design-text-token="label-lg">About Me</span>
+</a>
+<a class="drawer-link px-gutter-md py-2.5 rounded font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors" href="#education">
+<span data-design-text-token="label-lg">My Education</span>
+</a>
+<a class="drawer-link px-gutter-md py-2.5 rounded font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors" href="#skills">
+<span data-design-text-token="label-lg">My Skills</span>
+</a>
+<a class="drawer-link px-gutter-md py-2.5 rounded font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors" href="#projects">
+<span data-design-text-token="label-lg">My Projects</span>
+</a>
+<a class="drawer-link px-gutter-md py-2.5 rounded font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors" href="#experience">
+<span data-design-text-token="label-lg">Experience &amp; Activities</span>
+</a>
+<a class="drawer-link px-gutter-md py-2.5 rounded font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container transition-colors" href="#contact">
+<span data-design-text-token="label-lg">Contact Me</span>
+</a>
+</nav>
+</div>
+<div class="pt-gutter-md border-t border-light-outline dark:border-dark-outline flex items-center justify-between">
+<span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Appearance</span>
+<button class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" id="drawer-theme-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md" id="drawer-theme-icon">dark_mode</span>
+<span data-design-text-token="label-lg" id="drawer-theme-label">Dark</span>
+</button>
+</div>
+</aside>
+</div>
+<main>
+<!-- 1. Home (Hero Section) -->
+<section class="max-w-6xl mx-auto px-gutter-lg py-section" id="home">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+<div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container border border-light-outline dark:border-dark-outline">
+<span class="w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary"></span>
+<span class="font-label text-label-sm text-light-on-primary-container dark:text-dark-on-primary-container" data-design-text-token="label-sm">Available for Web &amp; UI/UX Projects</span>
+</div>
+<div class="flex flex-col gap-gutter-sm">
+<h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              Janith Navoda
+            </h1>
+<p class="font-title text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant flex flex-wrap items-center gap-gutter-xs">
+<span data-design-text-token="title-lg">Hi, I'm a</span>
+<span class="role-transition text-light-primary dark:text-dark-primary font-semibold" data-design-text-token="title-lg" id="rotating-role">Web Developer &amp; Designer</span>
+</p>
+</div>
+<p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            I craft fast-loading, responsive web interfaces and intuitive user experiences. Focused on clean semantic HTML5, modern CSS3, vanilla JavaScript, and thoughtful UI/UX systems that feel effortless across every screen.
+          </p>
+<div class="hero-cta-group flex flex-wrap items-center gap-gutter-md">
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-accent" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="#projects">
+<span data-design-text-token="label-lg">My Works</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_downward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-card text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-accent" href="Janith_Navoda_CV.pdf" id="download-cv-btn" target="_blank" rel="noopener noreferrer">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">description</span>
+<span data-design-text-token="label-lg">Download CV</span>
+</a>
+</div>
+<!-- Social & Direct Contact Icon Links -->
+<div class="social-links flex items-center gap-gutter-sm pt-gutter-xs">
+<a aria-label="Janith Navoda on GitHub" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary" href="https://github.com/Janith-Navod" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path>
+</svg>
+</a>
+<a aria-label="Janith Navoda on LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary" href="https://www.linkedin.com/in/janith-navod-918369366/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+</svg>
+</a>
+<a aria-label="Email Janith Navoda" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary" href="mailto:janithnavod88@gmail.com">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">mail</span>
+</a>
+</div>
+</div>
+<!-- Profile Photo Frame -->
+<div class="lg:col-span-5 flex justify-center lg:justify-end">
+<div class="relative p-2 rounded-xl border-2 border-light-primary/30 dark:border-dark-primary/40 bg-light-surface-container dark:bg-dark-surface-card">
+<img alt="Portrait of Janith Navoda" class="w-72 h-72 sm:w-80 sm:h-80 object-cover rounded-lg" src="profile.jpeg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. About Me -->
+<section class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container" id="about">
+<div class="max-w-6xl mx-auto px-gutter-lg py-section">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+<div class="lg:col-span-4">
+<h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">About Me</h2>
+<p class="font-body text-body-md text-light-primary dark:text-dark-primary mt-gutter-xs" data-design-text-token="body-md">ICT Undergraduate &amp; Product-Minded Builder</p>
+</div>
+<div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+<p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              I am Janith Navoda, an ICT undergraduate at the University of Vavuniya passionate about UI/UX design, responsive frontend development, and clean digital products. My workflow bridges Figma wireframing and visual hierarchy with lightweight, accessible HTML5, CSS3, and JavaScript implementation—ensuring every interface looks sharp and loads fast.
+            </p>
+<div>
+<a class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:opacity-95" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="#contact">
+<span data-design-text-token="label-lg">Contact Me</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. My Education -->
+<section class="border-t border-light-outline dark:border-dark-outline" id="education">
+<div class="max-w-6xl mx-auto px-gutter-lg py-section">
+<div class="mb-gutter-xl">
+<h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">My Education</h2>
+</div>
+<div class="relative pl-gutter-lg border-l-2 border-light-primary dark:border-dark-primary">
+<article class="flex flex-col gap-gutter-sm p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined">
+<div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+                2025 – Present
+              </span>
+<span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                University of Vavuniya
+              </span>
+</div>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">
+              Bachelor of Information and Communication Technology (Honours)
+            </h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Pursuing honours-level coursework in web application engineering, human-computer interaction, database systems, and software design, applying academic theory directly into responsive frontend prototypes.
+            </p>
+</article>
+</div>
+</div>
+</section>
+<!-- 4. My Skills -->
+<section class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container" id="skills">
+<div class="max-w-6xl mx-auto px-gutter-lg py-section">
+<div class="mb-gutter-xl">
+<h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">My Skills</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<!-- Group 1: Frontend -->
+<article class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined">
+<header class="flex items-center gap-gutter-sm">
+<span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">code</span>
+</span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Frontend</h3>
+</header>
+<div class="grid grid-cols-2 gap-gutter-sm">
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">html</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">HTML</span>
+</div>
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">css</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">CSS</span>
+</div>
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">javascript</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">JavaScript</span>
+</div>
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">deployed_code</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">React</span>
+</div>
+</div>
+</article>
+<!-- Group 2: Design -->
+<article class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined">
+<header class="flex items-center gap-gutter-sm">
+<span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">design_services</span>
+</span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Design</h3>
+</header>
+<div class="grid grid-cols-2 gap-gutter-sm">
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">layers</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Figma</span>
+</div>
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">photo_filter</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Photoshop</span>
+</div>
+<div class="col-span-2 flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">draw</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Illustrator</span>
+</div>
+</div>
+</article>
+<!-- Group 3: Tools -->
+<article class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined">
+<header class="flex items-center gap-gutter-sm">
+<span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">build</span>
+</span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Tools</h3>
+</header>
+<div class="grid grid-cols-1 gap-gutter-sm">
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">commit</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">GitHub</span>
+</div>
+<div class="flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary">terminal</span>
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">VS Code</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- 5. My Projects (Horizontal Scrollable Carousel) -->
+<section class="border-t border-light-outline dark:border-dark-outline" id="projects">
+<div class="max-w-6xl mx-auto px-gutter-lg py-section">
+<div class="flex items-center justify-between gap-gutter-md mb-gutter-xl">
+<div>
+<h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">My Projects</h2>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Scroll horizontally or use controls to explore selected builds and UI designs.</p>
+</div>
+<div class="flex items-center gap-gutter-sm shrink-0">
+<button aria-label="Scroll projects left" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary" data-carousel-prev="projects-track" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">chevron_left</span>
+</button>
+<button aria-label="Scroll projects right" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary hover:text-light-primary dark:hover:text-dark-primary" data-carousel-next="projects-track" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-gutter-lg overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-gutter-sm" id="projects-track">
+<!-- Project 1: MartX -->
+<article class="snap-start shrink-0 w-80 sm:w-96 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<div class="flex flex-col gap-gutter-md">
+<div class="overflow-hidden rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+<img alt="MartX E-Commerce Marketplace screenshot" class="w-full h-44 object-cover object-top" src="project1.jpeg"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="inline-flex self-start px-2.5 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+                  Frontend Only (HTML, CSS, JS)
+                </span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">
+                  MartX — E-Commerce Marketplace
+                </h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Multi-category online marketplace featuring flash-sale countdowns, category filters, and interactive cart feedback.
+                </p>
+</div>
+</div>
+<footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+<button class="open-screenshot-btn flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline dark:border-dark-outline bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors hover:border-light-primary dark:hover:border-dark-primary" data-screenshot-src="project1.jpeg" data-screenshot-title="MartX — E-Commerce Marketplace" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">screenshot_monitor</span>
+<span data-design-text-token="label-lg">Screenshot</span>
+</button>
+<a class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-opacity hover:opacity-95" href="https://janith-navod.github.io/MartX/" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">View Project</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">open_in_new</span>
+</a>
+</footer>
+</article>
+<!-- Project 2: FinTrack -->
+<article class="snap-start shrink-0 w-80 sm:w-96 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<div class="flex flex-col gap-gutter-md">
+<div class="overflow-hidden rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+<img alt="FinTrack Money Management System screenshot" class="w-full h-44 object-cover object-center" src="project2.jpeg"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="inline-flex self-start px-2.5 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+                  Wireframe &amp; UI Design (Figma)
+                </span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">
+                  FinTrack — Money Management System
+                </h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Mobile-first personal finance UI tracking income, expenses, monthly budget health, and recent transactions.
+                </p>
+</div>
+</div>
+<footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+<button class="open-screenshot-btn flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline dark:border-dark-outline bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors hover:border-light-primary dark:hover:border-dark-primary" data-screenshot-src="project2.jpeg" data-screenshot-title="FinTrack — Money Management System" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">screenshot_monitor</span>
+<span data-design-text-token="label-lg">Screenshot</span>
+</button>
+<a class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-opacity hover:opacity-95" href="https://www.figma.com/proto/0bYrMWfxPmqCAJdUWEPgSj/Untitled?node-id=0-1&amp;t=HyavgWPl6tqxPN1L-1" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">View Project</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">open_in_new</span>
+</a>
+</footer>
+</article>
+<!-- Project 3: CareSL -->
+<article class="snap-start shrink-0 w-80 sm:w-96 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<div class="flex flex-col gap-gutter-md">
+<div class="overflow-hidden rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+<img alt="CareSL Doctor Channeling Platform screenshot" class="w-full h-44 object-cover object-top" src="project3.jpeg"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="inline-flex self-start px-2.5 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+                  Frontend Only (HTML, CSS, JS)
+                </span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">
+                  CareSL — Doctor Channeling Platform
+                </h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Healthcare booking interface for filtering Sri Lankan specialists by hospital, specialty, and available time slots.
+                </p>
+</div>
+</div>
+<footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+<button class="open-screenshot-btn flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline dark:border-dark-outline bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors hover:border-light-primary dark:hover:border-dark-primary" data-screenshot-src="project3.jpeg" data-screenshot-title="CareSL — Doctor Channeling Platform" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">screenshot_monitor</span>
+<span data-design-text-token="label-lg">Screenshot</span>
+</button>
+<a class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-opacity hover:opacity-95" href="https://janith-navod.github.io/CareSL/" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">View Project</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">open_in_new</span>
+</a>
+</footer>
+</article>
+<!-- Project 4: ShopFlow -->
+<article class="snap-start shrink-0 w-80 sm:w-96 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<div class="flex flex-col gap-gutter-md">
+<div class="overflow-hidden rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+<img alt="ShopFlow E-Commerce Storefront UI screenshot" class="w-full h-44 object-cover object-center" src="project4.jpeg"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<span class="inline-flex self-start px-2.5 py-1 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">
+                  UI Design Only (Figma)
+                </span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">
+                  ShopFlow — E-Commerce Storefront UI
+                </h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+                  Mobile-optimized storefront design showcasing product cards, discount badges, claim progress, and bottom tab navigation.
+                </p>
+</div>
+</div>
+<footer class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+<button class="open-screenshot-btn flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline dark:border-dark-outline bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors hover:border-light-primary dark:hover:border-dark-primary" data-screenshot-src="project4.jpeg" data-screenshot-title="ShopFlow — E-Commerce Storefront UI" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">screenshot_monitor</span>
+<span data-design-text-token="label-lg">Screenshot</span>
+</button>
+<a class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-opacity hover:opacity-95" href="https://www.figma.com/proto/0bYrMWfxPmqCAJdUWEPgSj/Untitled?node-id=10-1017&amp;p=f&amp;t=M7Ja0FfFCPs0juDG-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=10%3A2" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">View Project</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">open_in_new</span>
+</a>
+</footer>
+</article>
+</div>
+</div>
+</section>
+<!-- 6. Experience & Activities (Fixed 3-Column Grid) -->
+<section class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container" id="experience">
+<div class="max-w-6xl mx-auto px-gutter-lg py-section">
+<div class="mb-gutter-xl">
+<h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Experience &amp; Activities</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined">
+<span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">trending_up</span>
+</span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Professional Development</h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Sharpening production habits in semantic HTML5, responsive CSS architecture, component-driven Figma workflows, and GitHub Pages deployment.
+            </p>
+</article>
+<article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined">
+<span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">school</span>
+</span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Academic Project Experience</h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Designing and building collaborative ICT coursework prototypes at the University of Vavuniya—spanning user flows, wireframes, and interactive web builds.
+            </p>
+</article>
+<article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-card transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined">
+<span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">auto_stories</span>
+</span>
+<h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Independent Learning</h3>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+              Self-directed exploration of modern UI/UX systems, vanilla JavaScript patterns, React fundamentals, and web performance optimization.
+            </p>
+</article>
+</div>
+</div>
+</section>
+<!-- 7. Contact Me -->
+<section class="border-t border-light-outline dark:border-dark-outline" id="contact">
+<div class="max-w-6xl mx-auto px-gutter-lg py-section">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+<div class="lg:col-span-5 flex flex-col gap-gutter-md">
+<h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Contact Me</h2>
+<p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+              Have a web project, UI/UX collaboration, or internship opportunity? Send a message directly or connect via LinkedIn and GitHub.
+            </p>
+<div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+<a class="inline-flex items-center gap-gutter-sm font-body text-body-md text-light-primary dark:text-dark-primary hover:underline" href="mailto:janithnavod88@gmail.com">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">mail</span>
+<span data-design-text-token="body-md">janithnavod88@gmail.com</span>
+</a>
+<div class="flex items-center gap-gutter-sm pt-gutter-xs">
+<a class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors" href="https://www.linkedin.com/in/janith-navod-918369366/" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">LinkedIn</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors" href="https://github.com/Janith-Navod" rel="noopener noreferrer" target="_blank">
+<span data-design-text-token="label-lg">GitHub</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<form class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-card" id="contact-form" novalidate="">
+<label class="flex flex-col gap-gutter-xs" data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text">
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Name</span>
+<input class="w-full px-gutter-md py-3 rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary" id="contact-name" placeholder="Type name" required="" type="text"/>
+</label>
+<label class="flex flex-col gap-gutter-xs" data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon">
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Email</span>
+<input class="w-full px-gutter-md py-3 rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary" id="contact-email" inputmode="email" placeholder="Type email" required="" type="email"/>
+</label>
+<label class="flex flex-col gap-gutter-xs">
+<span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Message</span>
+<textarea class="w-full px-gutter-md py-3 rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-body text-body-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary" id="contact-message" placeholder="Type message" required="" rows="4"></textarea>
+</label>
+<div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+<button class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:opacity-95" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit">
+<span data-design-text-token="label-lg">Send Message</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">send</span>
+</button>
+<p class="font-body text-body-md text-light-primary dark:text-dark-primary" data-design-text-token="body-md" hidden="" id="contact-feedback" role="status">
+                Opening your mail client to send to janithnavod88@gmail.com...
+              </p>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container">
+<div class="max-w-6xl mx-auto px-gutter-lg py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+<span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">
+        janith<span class="text-light-primary dark:text-dark-primary">.</span>
+</span>
+<p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+        © 2026 Janith Navoda. Built for fast, responsive web delivery.
+      </p>
+</div>
+</footer>
+<!-- Project Screenshot Lightbox Modal -->
+<dialog aria-labelledby="screenshot-modal-title" class="w-full max-w-4xl rounded-xl border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface p-0 backdrop:bg-dark-surface/75 backdrop:backdrop-blur-sm" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" id="screenshot-modal">
+<header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline dark:border-dark-outline">
+<h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg" id="screenshot-modal-title">Project Screenshot</h2>
+<button aria-label="Close screenshot preview" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary" id="close-screenshot-modal" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">close</span>
+</button>
+</header>
+<div class="p-gutter-lg bg-light-surface-container dark:bg-dark-surface">
+<img alt="Project screenshot preview" class="w-full max-h-[716px] object-contain rounded border border-light-outline dark:border-dark-outline" data-stitch-vh="max-h-[716px]===max-h-[70vh]" id="screenshot-modal-img" src=""/>
+</div>
+</dialog>
+<!-- CV Preview Modal -->
+
+
+<script defer="True" src="script.js"></script></body></html>
